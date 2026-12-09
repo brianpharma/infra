@@ -1,4 +1,5 @@
 # ZenPharma Dev Environment — managed via GitHub Actions CI/CD
+# Adding comment to indicate this is the main Terraform configuration for the dev environment
 locals {
   project = "pharma"
   env     = "dev"
