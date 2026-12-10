@@ -1,5 +1,6 @@
 # ZenPharma Dev Environment — managed via GitHub Actions CI/CD
 # Adding comment to indicate this is the main Terraform configuration for the dev environment
+# Adding this comment to provision the infra from GitHub Actions CI/CD Dec 10, 2026
 locals {
   project = "pharma"
   env     = "dev"
